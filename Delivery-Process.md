@@ -6,12 +6,12 @@ The project is delivered in four phases. Each phase has its own branch, created 
 
 | Branch | Content |
 |---|---|
-| `master` | This README only, until the final phase |
+| `main` | This README only, until the final phase |
 | `IBD2627_D1_Group12` | D1: requirements analysis and conceptual (ER) model |
 | `IBD2627_D2_Group12` | D2: relational implementation in PostgreSQL |
 | `IBD2627_D3_Group12` | D3: MongoDB integration, migration and sync |
 | `IBD2627_D4_Group12` | D4: optimization, indexing and benchmarks |
-| `IBD2627_Final_Group12` | Final clean-up, merged into `master` at the end |
+| `IBD2627_Final_Group12` | Final clean-up, merged into `main` at the end |
 
 The exact state submitted for each phase is tagged (`D1-submitted`, `D2-submitted`, and so on).
 
