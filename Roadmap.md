@@ -28,4 +28,4 @@ MongoDB will store the data that is schema-variable, nested or high-volume: `tec
 
 ## Final
 
-- Final clean-up and merge of all phases into `master`
+- Final clean-up and merge of all phases into `main`
